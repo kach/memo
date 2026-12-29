@@ -47,6 +47,7 @@
 
 ## Information theoretic calculations
 
+- [Value of Information](./demo-voi.ipynb)
 - [Expected information gain](./demo-eig.ipynb)
 - [Empowerment](./demo-empowerment.py)
 
